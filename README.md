@@ -4,9 +4,9 @@
 
 Software engineer focused on LLM inference and the agent tooling around it. I have been putting side projects on GitHub since 2020.
 
-Until November 2026 I was at [RunAnywhere](https://runanywhere.ai) (YC W26) for ten months, first as an intern and then as a software engineer. Agent launches used to spin up a new translation layer every time, so I replaced that with one gateway process that stays up between launches, and moved agent execution to Rust in wally. Some prompts do not need a large cloud model, so a local decision model (pplx-decider through llama.cpp and MLX) makes the routing choice on the device. Requests were also passing through six or seven internal services; collapsing that path and moving billing into a background job that writes to a PostgreSQL ledger brought a typical request from about 3 seconds to under a second.
+Until November 2026 I was at [RunAnywhere](https://runanywhere.ai) (YC W26) for ten months, first as an intern and then as a software engineer. Agent launches used to spin up a new translation layer every time, so I replaced that with one gateway process that stays up between launches, and moved agent execution to **Rust** in wally. Some prompts do not need a large cloud model, so a local decision model (pplx-decider through **llama.cpp** and **MLX**) makes the routing choice on the device. Requests were also passing through six or seven internal services; collapsing that path and moving billing into a background job that writes to a **PostgreSQL** ledger brought a typical request from about 3 seconds to under a second.
 
-On the device side I added the Hexagon NPU engine (qhexrt) to the Kotlin, Flutter, and React Native SDKs, speech routing that tries local transcription first, and LoRA support from the C++ core into the Android app. Fourteen SDK releases shipped across eight platforms in this period, along with the Android app itself, which I restructured around a separate inference process and rebuilt in Material 3.
+On the device side I added the **Qualcomm Hexagon NPU** engine (qhexrt) to the Kotlin, Flutter, and React Native SDKs, speech routing that tries local transcription first, and **LoRA** support from the C++ core into the Android app. Fourteen SDK releases shipped across eight platforms in this period, along with the Android app itself, which I restructured around a separate inference process and rebuilt in Material 3.
 
 Before that, at Ravian AI, I built the Android companion and the FastAPI/Postgres backend behind it for a desktop beta, with WebSocket sync across devices.
 
@@ -22,6 +22,6 @@ Before that, at Ravian AI, I built the Android companion and the FastAPI/Postgre
 
 I also wrote Hexagon DSP kernels that skip the QNN SDK. The benchmark reported 8 TFLOPS. The matrix unit was fused off, and every output byte was zero. That writeup is [here](https://siddhesh-blogs.vercel.app/bypassing-qnn-running-llms-on-hexagon-dsp).
 
-`C++` `Rust` `Kotlin` `Python` `TypeScript` `llama.cpp` `MLX` `Hexagon/QNN` `PostgreSQL` `Android`
+**C++** · **Rust** · **Kotlin** · **Python** · **TypeScript** · **llama.cpp** · **MLX** · **Qualcomm Hexagon NPU** · **PostgreSQL** · **Android**
 
 [Blog](https://siddhesh-blogs.vercel.app) · [Email](mailto:siddheshsonar2377@gmail.com) · [LinkedIn](https://www.linkedin.com/in/siddhesh2377/)
